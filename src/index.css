@@ -1,0 +1,43 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root, * {
+  font-family: 'Host Grotesk', sans-serif !important;
+}
+
+h1, h2, h3, h4, h5, h6, span {
+  font-family: 'Sora', sans-serif !important;
+}
+
+body {
+  background: #ffffff;
+  color: #0D1117;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@keyframes sway {
+  0%   { transform: rotate(-3deg) translateY(0px); }
+  25%  { transform: rotate(2deg) translateY(-8px); }
+  50%  { transform: rotate(-2deg) translateY(-4px); }
+  75%  { transform: rotate(3deg) translateY(-10px); }
+  100% { transform: rotate(-3deg) translateY(0px); }
+}
+
+.parachute-sway {
+  animation: sway 4s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+.hero-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  width: 100%;
+}
