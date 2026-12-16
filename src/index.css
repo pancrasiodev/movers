@@ -1,15 +1,184 @@
+/* Self-Hosted Fast Local Fonts */
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-400.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-400-ext.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-500.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-500-ext.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-600.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-600-ext.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Host Grotesk';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/host-grotesk-700.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-400-ext.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-400.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-500-ext.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-500.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-600-ext.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-600.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-700-ext.woff2') format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/plus-jakarta-sans-700.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+
+/* Modern Responsive Utility Classes (Zero-bloat replacement for Bootstrap) */
+@media (max-width: 1199px) {
+  .d-xl-flex { display: none !important; }
+}
+@media (min-width: 1200px) {
+  .d-xl-flex { display: flex !important; }
+  .d-xl-none { display: none !important; }
+}
+.d-none { display: none; }
+.d-flex { display: flex; }
+.d-block { display: block; }
+
+/* Subtle Interactive Micro-Interactions & Performance Enhancements */
+@keyframes softPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+@keyframes subtleShine {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.interactive-hover-lift {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease !important;
+  will-change: transform;
+}
+.interactive-hover-lift:hover {
+  transform: translateY(-3px) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
 *, *::before, *::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-html, body, #root, * {
-  font-family: 'Host Grotesk', sans-serif !important;
+html, body, #root {
+  font-family: 'Host Grotesk', 'Plus Jakarta Sans', -apple-system, sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6, span {
-  font-family: 'Sora', sans-serif !important;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Host Grotesk', 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+}
+
+html, body {
+  overflow-x: clip;
+  max-width: 100vw;
 }
 
 body {
@@ -41,3 +210,282 @@ img {
   margin: 0 auto;
   width: 100%;
 }
+
+select option {
+  background: #ffffff;
+  color: #0D1117;
+}
+
+.goog-te-banner-frame { display: none !important; }
+body { top: 0 !important; }
+.goog-te-gadget span { display: none !important; }
+.goog-logo-link { display: none !important; }
+
+select option {
+  background: #ffffff;
+  color: #0D1117;
+}
+
+.hero-bg {
+  background-image: url('/images/hero-background.webp');
+  background-size: cover;
+  background-position: center bottom;
+}
+
+/* Bootstrap link reset to prevent raw blue underlines */
+a {
+  text-decoration: none !important;
+  color: inherit;
+}
+a:hover {
+  text-decoration: none !important;
+}
+
+/* Footer high-contrast link visibility override */
+.atla-footer-master a,
+.atla-footer-master a span,
+.atla-nav-link,
+.atla-nav-link span,
+.atla-signup-pill-btn,
+.atla-signup-pill-btn span {
+  color: #FFFFFF !important;
+  font-family: 'Host Grotesk', 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+}
+.atla-footer-master a:hover,
+.atla-footer-master a:hover span {
+  color: #38BDF8 !important;
+}
+.atla-footer-master .atla-link-bullet {
+  color: #0180D4 !important;
+}
+
+/* PreFooter Blue Card Let's Chat Button */
+.blue-card-chat-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  background: #0D1117 !important;
+  color: #FFFFFF !important;
+  border-radius: 9999px !important;
+  padding: 14px 34px !important;
+  font-family: 'Host Grotesk', 'Plus Jakarta Sans', -apple-system, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+  text-decoration: none !important;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45) !important;
+  transition: all 0.2s ease !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  flex-shrink: 0 !important;
+}
+
+.blue-card-chat-btn span,
+.blue-card-chat-btn svg {
+  color: #FFFFFF !important;
+  stroke: #FFFFFF !important;
+}
+
+.blue-card-chat-btn:hover {
+  background: #181F2A !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6) !important;
+  color: #FFFFFF !important;
+}
+
+/* ── Engine Navbar Unscoped Overrides (Fixes Next.js Link styling) ── */
+.engine-navbar-master:not(.is-scrolled):not(.is-mobile-open) {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  border-bottom: none !important;
+}
+
+.engine-navbar-master .engine-nav-link-plain {
+  color: #FFFFFF !important;
+  font-family: 'Host Grotesk', -apple-system, sans-serif !important;
+  font-size: 14.5px !important;
+  font-weight: 500 !important;
+  padding: 8px 14px !important;
+  text-decoration: none !important;
+  border-radius: 9999px !important;
+  transition: all 0.18s ease !important;
+  white-space: nowrap !important;
+  display: inline-block !important;
+}
+
+.engine-navbar-master .engine-nav-link-plain:hover {
+  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, 0.16) !important;
+}
+
+.engine-navbar-master .engine-primary-cta-btn {
+  background: #FFFFFF !important;
+  color: #072042 !important;
+  font-family: 'Host Grotesk', -apple-system, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.01em !important;
+  padding: 10px 22px !important;
+  border-radius: 9999px !important;
+  text-decoration: none !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-shadow: 0 4px 14px rgba(7, 32, 66, 0.18) !important;
+  transition: all 0.2s ease !important;
+  white-space: nowrap !important;
+}
+
+.engine-navbar-master .engine-primary-cta-btn:hover {
+  background: #FACC15 !important;
+  color: #072042 !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 18px rgba(7, 32, 66, 0.25) !important;
+}
+
+.engine-navbar-master.is-scrolled .engine-nav-link-plain {
+  color: #FFFFFF !important;
+}
+
+.engine-navbar-master.is-scrolled .engine-nav-link-plain:hover {
+  color: #FFFFFF !important;
+  background: rgba(255, 255, 255, 0.18) !important;
+}
+
+/* ── Company & Dropdown Popover Link Layout (Text beside Icon) ── */
+.engine-dropdown-popover .popover-item {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+  padding: 12px 14px !important;
+  border-radius: 14px !important;
+  text-decoration: none !important;
+  transition: background 0.18s ease, transform 0.18s ease !important;
+  cursor: pointer !important;
+}
+
+.engine-dropdown-popover .popover-item:hover {
+  background: #F8FAFC !important;
+  transform: translateX(2px) !important;
+}
+
+.engine-dropdown-popover .item-icon-pill {
+  width: 36px !important;
+  height: 36px !important;
+  border-radius: 10px !important;
+  background: #F0F9FF !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+
+.engine-dropdown-popover .item-text {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 2px !important;
+  flex: 1 !important;
+}
+
+.engine-dropdown-popover .item-title {
+  font-size: 14.5px !important;
+  font-weight: 600 !important;
+  color: #0F172A !important;
+  line-height: 1.35 !important;
+}
+
+.engine-dropdown-popover .item-desc {
+  font-size: 12.5px !important;
+  color: #64748B !important;
+  line-height: 1.4 !important;
+}
+
+/* ── Subtle Global Engagement Micro-Animations ── */
+@keyframes subtleFloatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes subtlePillShine {
+  0% { transform: translateX(-100%); }
+  25%, 100% { transform: translateX(200%); }
+}
+
+.subtle-hover-lift {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease !important;
+  will-change: transform;
+}
+
+.subtle-hover-lift:hover {
+  transform: translateY(-4px) !important;
+}
+
+/* Button Arrow Slide */
+.cta-slide-arrow {
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  display: inline-block;
+}
+
+button:hover .cta-slide-arrow,
+a:hover .cta-slide-arrow {
+  transform: translate(3px, -3px) !important;
+}
+
+/* Accessible Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Hero Buttons Absolute Styling Guarantee (No Glow, Clean Grounded Shadow) ── */
+.hero-primary-btn {
+  background: #0180D4 !important;
+  color: #FFFFFF !important;
+  border-radius: 9999px !important;
+  padding: 16px 36px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+  text-decoration: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+  transition: all 0.2s ease !important;
+  position: relative !important;
+}
+
+.hero-primary-btn:hover {
+  background: #006eb8 !important;
+  color: #FFFFFF !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35) !important;
+}
+
+.hero-secondary-btn {
+  background-color: #FFFFFF !important;
+  color: #081120 !important;
+  border-radius: 9999px !important;
+  padding: 15px 32px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18) !important;
+  transition: all 0.2s ease !important;
+}
+
+.hero-secondary-btn:hover {
+  background-color: #F8FAFC !important;
+  color: #081120 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25) !important;
+}
+

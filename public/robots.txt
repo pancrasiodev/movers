@@ -1,0 +1,11 @@
+# Robots.txt for Magic Moving Kenya
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+
+# Host
+Host: https://magicmoving.co.ke
+
+# Sitemaps
+Sitemap: https://magicmoving.co.ke/sitemap.xml

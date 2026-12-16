@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgGradLA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080C14"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <radialGradient id="glowLA" cx="50%" cy="42%" r="40%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadowLA" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bgGradLA)"/>
+  <circle cx="400" cy="200" r="220" fill="url(#glowLA)"/>
+
+  <!-- Blueprint Lines -->
+  <path d="M0 100 H800 M0 200 H800 M0 300 H800 M0 400 H800 M200 0 V500 M400 0 V500 M600 0 V500" stroke="#334155" stroke-width="1" stroke-opacity="0.2"/>
+
+  <!-- Avatar Circle -->
+  <g filter="url(#shadowLA)">
+    <circle cx="400" cy="180" r="82" fill="#0B111A" stroke="#FBBF24" stroke-width="2.5" stroke-dasharray="5 4"/>
+    <circle cx="400" cy="180" r="72" fill="#131D2D" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+    <circle cx="400" cy="155" r="28" fill="#CBD5E1"/>
+    <path d="M348 222 C348 194, 370 186, 400 186 C430 186, 452 194, 452 222 Z" fill="#CBD5E1"/>
+  </g>
+
+  <!-- Initials Badge -->
+  <rect x="362" y="238" width="76" height="26" rx="13" fill="#FBBF24" stroke="#FFFFFF" stroke-width="1.5"/>
+  <text x="400" y="256" font-family="'Plus Jakarta Sans', sans-serif" font-size="12" font-weight="800" fill="#0F172A" text-anchor="middle" letter-spacing="0.08em">LA</text>
+
+  <!-- Name & Title -->
+  <text x="400" y="322" font-family="'Host Grotesk', 'Plus Jakarta Sans', sans-serif" font-size="25" font-weight="600" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.02em">Laureen Areyo</text>
+  <text x="400" y="352" font-family="'Host Grotesk', 'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="500" fill="#FBBF24" text-anchor="middle" letter-spacing="0.04em">CUSTOMER CARE ASSISTANT</text>
+
+  <!-- Team Badge -->
+  <g transform="translate(400, 405)">
+    <rect x="-85" y="-13" width="170" height="26" rx="13" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="0" y="4" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="600" fill="#94A3B8" text-anchor="middle" letter-spacing="0.05em">MAGIC MOVERS TEAM</text>
+  </g>
+</svg>
